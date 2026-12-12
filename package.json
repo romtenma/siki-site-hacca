@@ -1,0 +1,34 @@
+{
+  "name": "siki-site-hacca",
+  "version": "1.0.0",
+  "description": "Siki site plugin for 薄荷飴 (ame.hacca.jp)",
+  "private": true,
+  "main": "dist/index.js",
+  "license": "MIT",
+  "siki": {
+    "type": "site",
+    "id": "hacca",
+    "apiVersion": 1,
+    "title": "薄荷飴",
+    "description": "5ch の BE ユーザーのスレ立て履歴（薄荷飴）をスレッド一覧として表示する",
+    "domains": [
+      "ame.hacca.jp"
+    ],
+    "homepage": "http://ame.hacca.jp/",
+    "repository": "https://github.com/romtenma/siki-site-hacca"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=cjs --target=node20 --outfile=dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"test/**/*.test.ts\"",
+    "validate": "npm run build && siki-site validate",
+    "pack": "npm run build && siki-site pack"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "esbuild": "^0.28.2",
+    "siki-site-plugin-sdk": "file:./tools/siki-site-plugin-sdk",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
