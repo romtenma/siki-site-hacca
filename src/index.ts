@@ -7,7 +7,7 @@
 //   http(s)://ame.hacca.jp/sasss/log-be2.cgi?i=<BE base number> → board
 
 // Only types come from the SDK, so the bundle holds this file's code alone.
-import type { BoardInfo, BoardRef, SiteContext, SitePlugin, SiteRef, ThreadPage, ThreadRow } from 'siki-site-plugin-sdk'
+import type { BoardInfo, BoardRef, SiteContext, SitePlugin, SiteRef, ThreadPage, ThreadRow } from '@romtenma/siki-site-plugin-sdk'
 
 const HOST = 'ame.hacca.jp'
 const ORIGIN = `https://${HOST}`
